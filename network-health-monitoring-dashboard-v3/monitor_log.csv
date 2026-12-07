@@ -1,0 +1,498 @@
+timestamp,name,host,method,status,latency_ms,detail
+2026-12-07 18:55:22,Google DNS,8.8.8.8,ICMP,ONLINE,154.0,ICMP Echo Reply received
+2026-12-07 18:55:22,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,148.0,ICMP Echo Reply received
+2026-12-07 18:55:25,Google Web,https://www.google.com,HTTPS,ONLINE,3199.0,HTTP 200 OK
+2026-12-07 18:55:25,GitHub API,https://api.github.com,HTTPS,ONLINE,3102.0,HTTP 200 OK
+2026-12-07 18:55:25,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,3296.9,HTTP 200 OK
+2026-12-07 18:55:27,Google DNS,8.8.8.8,ICMP,ONLINE,74.0,ICMP Echo Reply received
+2026-12-07 18:55:27,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,74.0,ICMP Echo Reply received
+2026-12-07 18:55:29,Google Web,https://www.google.com,HTTPS,ONLINE,2147.2,HTTP 200 OK
+2026-12-07 18:55:29,GitHub API,https://api.github.com,HTTPS,ONLINE,1971.1,HTTP 200 OK
+2026-12-07 18:55:29,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,2203.8,HTTP 200 OK
+2026-12-07 18:55:32,Google DNS,8.8.8.8,ICMP,ONLINE,56.0,ICMP Echo Reply received
+2026-12-07 18:55:32,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,55.0,ICMP Echo Reply received
+2026-12-07 18:55:33,Google Web,https://www.google.com,HTTPS,ONLINE,1419.2,HTTP 200 OK
+2026-12-07 18:55:35,GitHub API,https://api.github.com,HTTPS,ONLINE,2653.0,HTTP 200 OK
+2026-12-07 18:55:35,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,2836.1,HTTP 200 OK
+2026-12-07 18:55:37,Google DNS,8.8.8.8,ICMP,ONLINE,50.0,ICMP Echo Reply received
+2026-12-07 18:55:37,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,46.0,ICMP Echo Reply received
+2026-12-07 18:55:40,Google Web,https://www.google.com,HTTPS,ONLINE,3247.8,HTTP 200 OK
+2026-12-07 18:55:40,GitHub API,https://api.github.com,HTTPS,ONLINE,3053.4,HTTP 200 OK
+2026-12-07 18:55:40,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,3262.0,HTTP 200 OK
+2026-12-07 18:55:42,Google DNS,8.8.8.8,ICMP,ONLINE,55.0,ICMP Echo Reply received
+2026-12-07 18:55:42,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,41.0,ICMP Echo Reply received
+2026-12-07 18:55:46,Google Web,https://www.google.com,HTTPS,ONLINE,3953.5,HTTP 200 OK
+2026-12-07 18:55:47,GitHub API,https://api.github.com,HTTPS,ONLINE,4692.1,HTTP 200 OK
+2026-12-07 18:55:45,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,3213.3,HTTP 200 OK
+2026-12-07 18:55:47,Google DNS,8.8.8.8,ICMP,ONLINE,72.0,ICMP Echo Reply received
+2026-12-07 18:55:47,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,66.0,ICMP Echo Reply received
+2026-12-07 18:55:51,Google Web,https://www.google.com,HTTPS,ONLINE,3787.3,HTTP 200 OK
+2026-12-07 18:55:53,GitHub API,https://api.github.com,HTTPS,ONLINE,5608.7,HTTP 200 OK
+2026-12-07 18:55:51,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,3909.5,HTTP 200 OK
+2026-12-07 18:55:57,Google DNS,8.8.8.8,ICMP,ONLINE,72.0,ICMP Echo Reply received
+2026-12-07 18:55:57,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,69.0,ICMP Echo Reply received
+2026-12-07 18:56:00,Google Web,https://www.google.com,HTTPS,ONLINE,3178.7,HTTP 200 OK
+2026-12-07 18:56:00,GitHub API,https://api.github.com,HTTPS,ONLINE,3118.3,HTTP 200 OK
+2026-12-07 18:56:00,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,3289.9,HTTP 200 OK
+2026-12-07 18:56:02,Google DNS,8.8.8.8,ICMP,ONLINE,59.0,ICMP Echo Reply received
+2026-12-07 18:56:02,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,53.0,ICMP Echo Reply received
+2026-12-07 18:56:06,Google Web,https://www.google.com,HTTPS,ONLINE,4097.1,HTTP 200 OK
+2026-12-07 18:56:05,GitHub API,https://api.github.com,HTTPS,ONLINE,2819.1,HTTP 200 OK
+2026-12-07 18:56:05,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,3272.5,HTTP 200 OK
+2026-12-07 18:58:28,Google DNS,8.8.8.8,ICMP,ONLINE,50.0,ICMP Echo Reply received
+2026-12-07 18:58:28,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,47.0,ICMP Echo Reply received
+2026-12-07 18:58:29,Google Web,https://www.google.com,HTTPS,ONLINE,495.1,HTTP 200 OK
+2026-12-07 18:58:29,GitHub API,https://api.github.com,HTTPS,ONLINE,344.6,HTTP 200 OK
+2026-12-07 18:58:29,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,511.0,HTTP 200 OK
+2026-12-07 18:58:33,Google DNS,8.8.8.8,ICMP,ONLINE,52.0,ICMP Echo Reply received
+2026-12-07 18:58:33,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,51.0,ICMP Echo Reply received
+2026-12-07 18:58:34,Google Web,https://www.google.com,HTTPS,ONLINE,335.6,HTTP 200 OK
+2026-12-07 18:58:33,GitHub API,https://api.github.com,HTTPS,ONLINE,188.8,HTTP 200 OK
+2026-12-07 18:58:34,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,444.6,HTTP 200 OK
+2026-12-07 18:58:38,Google DNS,8.8.8.8,ICMP,ONLINE,59.0,ICMP Echo Reply received
+2026-12-07 18:58:38,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,53.0,ICMP Echo Reply received
+2026-12-07 18:58:39,Google Web,https://www.google.com,HTTPS,ONLINE,421.2,HTTP 200 OK
+2026-12-07 18:58:39,GitHub API,https://api.github.com,HTTPS,ONLINE,210.6,HTTP 200 OK
+2026-12-07 18:58:39,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,432.2,HTTP 200 OK
+2026-12-07 18:58:43,Google DNS,8.8.8.8,ICMP,ONLINE,63.0,ICMP Echo Reply received
+2026-12-07 18:58:43,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,54.0,ICMP Echo Reply received
+2026-12-07 18:58:44,Google Web,https://www.google.com,HTTPS,ONLINE,377.2,HTTP 200 OK
+2026-12-07 18:58:44,GitHub API,https://api.github.com,HTTPS,ONLINE,271.6,HTTP 200 OK
+2026-12-07 18:58:44,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,392.6,HTTP 200 OK
+2026-12-07 18:58:48,Google DNS,8.8.8.8,ICMP,ONLINE,67.0,ICMP Echo Reply received
+2026-12-07 18:58:48,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,64.0,ICMP Echo Reply received
+2026-12-07 18:58:49,Google Web,https://www.google.com,HTTPS,ONLINE,334.5,HTTP 200 OK
+2026-12-07 18:58:49,GitHub API,https://api.github.com,HTTPS,ONLINE,198.6,HTTP 200 OK
+2026-12-07 18:58:49,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,442.3,HTTP 200 OK
+2026-12-07 18:58:53,Google DNS,8.8.8.8,ICMP,ONLINE,61.0,ICMP Echo Reply received
+2026-12-07 18:58:53,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,61.0,ICMP Echo Reply received
+2026-12-07 18:58:54,Google Web,https://www.google.com,HTTPS,ONLINE,352.3,HTTP 200 OK
+2026-12-07 18:58:54,GitHub API,https://api.github.com,HTTPS,ONLINE,211.4,HTTP 200 OK
+2026-12-07 18:58:54,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,480.0,HTTP 200 OK
+2026-12-07 18:58:58,Google DNS,8.8.8.8,ICMP,ONLINE,76.0,ICMP Echo Reply received
+2026-12-07 18:58:58,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,79.0,ICMP Echo Reply received
+2026-12-07 18:58:59,Google Web,https://www.google.com,HTTPS,ONLINE,411.7,HTTP 200 OK
+2026-12-07 18:58:59,GitHub API,https://api.github.com,HTTPS,ONLINE,193.2,HTTP 200 OK
+2026-12-07 18:58:59,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,419.1,HTTP 200 OK
+2026-12-07 18:59:05,Google DNS,8.8.8.8,ICMP,ONLINE,58.0,ICMP Echo Reply received
+2026-12-07 18:59:05,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,53.0,ICMP Echo Reply received
+2026-12-07 18:59:05,Google Web,https://www.google.com,HTTPS,ONLINE,912.4,HTTP 200 OK
+2026-12-07 18:59:05,GitHub API,https://api.github.com,HTTPS,ONLINE,206.9,HTTP 200 OK
+2026-12-07 18:59:05,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,493.6,HTTP 200 OK
+2026-12-07 18:59:15,Google DNS,8.8.8.8,ICMP,ONLINE,62.0,ICMP Echo Reply received
+2026-12-07 18:59:15,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,62.0,ICMP Echo Reply received
+2026-12-07 18:59:15,Google Web,https://www.google.com,HTTPS,ONLINE,397.4,HTTP 200 OK
+2026-12-07 18:59:15,GitHub API,https://api.github.com,HTTPS,ONLINE,206.4,HTTP 200 OK
+2026-12-07 18:59:15,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,447.5,HTTP 200 OK
+2026-12-07 18:59:25,Google DNS,8.8.8.8,ICMP,ONLINE,69.0,ICMP Echo Reply received
+2026-12-07 18:59:25,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,66.0,ICMP Echo Reply received
+2026-12-07 18:59:25,Google Web,https://www.google.com,HTTPS,ONLINE,417.1,HTTP 200 OK
+2026-12-07 18:59:25,GitHub API,https://api.github.com,HTTPS,ONLINE,204.1,HTTP 200 OK
+2026-12-07 18:59:25,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,430.8,HTTP 200 OK
+2026-12-07 18:59:35,Google DNS,8.8.8.8,ICMP,ONLINE,118.0,ICMP Echo Reply received
+2026-12-07 18:59:35,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,120.0,ICMP Echo Reply received
+2026-12-07 18:59:35,Google Web,https://www.google.com,HTTPS,ONLINE,451.9,HTTP 200 OK
+2026-12-07 18:59:35,GitHub API,https://api.github.com,HTTPS,ONLINE,354.6,HTTP 200 OK
+2026-12-07 18:59:35,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,489.5,HTTP 200 OK
+2026-12-07 18:59:45,Google DNS,8.8.8.8,ICMP,ONLINE,58.0,ICMP Echo Reply received
+2026-12-07 18:59:45,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,55.0,ICMP Echo Reply received
+2026-12-07 18:59:45,Google Web,https://www.google.com,HTTPS,ONLINE,332.1,HTTP 200 OK
+2026-12-07 18:59:45,GitHub API,https://api.github.com,HTTPS,ONLINE,262.8,HTTP 200 OK
+2026-12-07 18:59:45,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,448.0,HTTP 200 OK
+2026-12-07 18:59:55,Google DNS,8.8.8.8,ICMP,ONLINE,78.0,ICMP Echo Reply received
+2026-12-07 18:59:55,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,69.0,ICMP Echo Reply received
+2026-12-07 18:59:55,Google Web,https://www.google.com,HTTPS,ONLINE,478.4,HTTP 200 OK
+2026-12-07 18:59:55,GitHub API,https://api.github.com,HTTPS,ONLINE,233.0,HTTP 200 OK
+2026-12-07 18:59:55,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,443.2,HTTP 200 OK
+2026-12-07 19:00:05,Google DNS,8.8.8.8,ICMP,ONLINE,70.0,ICMP Echo Reply received
+2026-12-07 19:00:05,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,67.0,ICMP Echo Reply received
+2026-12-07 19:00:05,Google Web,https://www.google.com,HTTPS,ONLINE,394.3,HTTP 200 OK
+2026-12-07 19:00:05,GitHub API,https://api.github.com,HTTPS,ONLINE,217.2,HTTP 200 OK
+2026-12-07 19:00:05,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,405.5,HTTP 200 OK
+2026-12-07 19:00:15,Google DNS,8.8.8.8,ICMP,ONLINE,52.0,ICMP Echo Reply received
+2026-12-07 19:00:15,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,50.0,ICMP Echo Reply received
+2026-12-07 19:00:15,Google Web,https://www.google.com,HTTPS,ONLINE,374.8,HTTP 200 OK
+2026-12-07 19:00:15,GitHub API,https://api.github.com,HTTPS,ONLINE,219.3,HTTP 200 OK
+2026-12-07 19:00:15,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,421.9,HTTP 200 OK
+2026-12-07 19:00:25,Google DNS,8.8.8.8,ICMP,ONLINE,79.0,ICMP Echo Reply received
+2026-12-07 19:00:25,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,79.0,ICMP Echo Reply received
+2026-12-07 19:00:25,Google Web,https://www.google.com,HTTPS,ONLINE,424.0,HTTP 200 OK
+2026-12-07 19:00:25,GitHub API,https://api.github.com,HTTPS,ONLINE,359.2,HTTP 200 OK
+2026-12-07 19:00:25,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,455.5,HTTP 200 OK
+2026-12-07 19:00:35,Google DNS,8.8.8.8,ICMP,ONLINE,94.0,ICMP Echo Reply received
+2026-12-07 19:00:35,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,84.0,ICMP Echo Reply received
+2026-12-07 19:00:35,Google Web,https://www.google.com,HTTPS,ONLINE,435.6,HTTP 200 OK
+2026-12-07 19:00:35,GitHub API,https://api.github.com,HTTPS,ONLINE,251.9,HTTP 200 OK
+2026-12-07 19:00:35,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,459.0,HTTP 200 OK
+2026-12-07 19:00:45,Google DNS,8.8.8.8,ICMP,ONLINE,65.0,ICMP Echo Reply received
+2026-12-07 19:00:45,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,68.0,ICMP Echo Reply received
+2026-12-07 19:00:45,Google Web,https://www.google.com,HTTPS,ONLINE,482.4,HTTP 200 OK
+2026-12-07 19:00:45,GitHub API,https://api.github.com,HTTPS,ONLINE,254.9,HTTP 200 OK
+2026-12-07 19:00:45,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,476.5,HTTP 200 OK
+2026-12-07 19:00:57,Google DNS,8.8.8.8,TCP:53,ONLINE,592.4,TCP port 53 connected (ICMP blocked)
+2026-12-07 19:00:57,Cloudflare DNS,1.1.1.1,TCP:443,ONLINE,592.3,TCP port 443 connected (ICMP blocked)
+2026-12-07 19:00:57,Google Web,https://www.google.com,HTTPS,ONLINE,2589.4,HTTP 200 OK
+2026-12-07 19:00:57,GitHub API,https://api.github.com,HTTPS,ONLINE,2343.1,HTTP 200 OK
+2026-12-07 19:00:57,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,2552.4,HTTP 200 OK
+2026-12-07 19:01:05,Google DNS,8.8.8.8,ICMP,ONLINE,100.0,ICMP Echo Reply received
+2026-12-07 19:01:05,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,102.0,ICMP Echo Reply received
+2026-12-07 19:01:05,Google Web,https://www.google.com,HTTPS,ONLINE,665.6,HTTP 200 OK
+2026-12-07 19:01:05,GitHub API,https://api.github.com,HTTPS,ONLINE,435.7,HTTP 200 OK
+2026-12-07 19:01:05,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,623.6,HTTP 200 OK
+2026-12-07 19:01:15,Google DNS,8.8.8.8,ICMP,ONLINE,90.0,ICMP Echo Reply received
+2026-12-07 19:01:15,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,86.0,ICMP Echo Reply received
+2026-12-07 19:01:15,Google Web,https://www.google.com,HTTPS,ONLINE,541.0,HTTP 200 OK
+2026-12-07 19:01:15,GitHub API,https://api.github.com,HTTPS,ONLINE,506.7,HTTP 200 OK
+2026-12-07 19:01:15,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,623.1,HTTP 200 OK
+2026-12-07 19:01:25,Google DNS,8.8.8.8,ICMP,ONLINE,132.0,ICMP Echo Reply received
+2026-12-07 19:01:25,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,132.0,ICMP Echo Reply received
+2026-12-07 19:01:25,Google Web,https://www.google.com,HTTPS,ONLINE,594.6,HTTP 200 OK
+2026-12-07 19:01:25,GitHub API,https://api.github.com,HTTPS,ONLINE,512.6,HTTP 200 OK
+2026-12-07 19:01:25,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,670.3,HTTP 200 OK
+2026-12-07 19:01:35,Google DNS,8.8.8.8,ICMP,ONLINE,106.0,ICMP Echo Reply received
+2026-12-07 19:01:35,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,106.0,ICMP Echo Reply received
+2026-12-07 19:01:35,Google Web,https://www.google.com,HTTPS,ONLINE,790.9,HTTP 200 OK
+2026-12-07 19:01:35,GitHub API,https://api.github.com,HTTPS,ONLINE,499.4,HTTP 200 OK
+2026-12-07 19:01:35,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,785.7,HTTP 200 OK
+2026-12-07 19:01:45,Google DNS,8.8.8.8,ICMP,ONLINE,88.0,ICMP Echo Reply received
+2026-12-07 19:01:45,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,86.0,ICMP Echo Reply received
+2026-12-07 19:01:48,Google Web,https://www.google.com,HTTPS,ONLINE,3570.6,HTTP 200 OK
+2026-12-07 19:01:48,GitHub API,https://api.github.com,HTTPS,ONLINE,3506.8,HTTP 200 OK
+2026-12-07 19:01:48,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,3672.9,HTTP 200 OK
+2026-12-07 19:01:55,Google DNS,8.8.8.8,ICMP,ONLINE,113.0,ICMP Echo Reply received
+2026-12-07 19:01:55,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,113.0,ICMP Echo Reply received
+2026-12-07 19:01:55,Google Web,https://www.google.com,HTTPS,ONLINE,495.8,HTTP 200 OK
+2026-12-07 19:01:55,GitHub API,https://api.github.com,HTTPS,ONLINE,335.9,HTTP 200 OK
+2026-12-07 19:01:55,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,630.1,HTTP 200 OK
+2026-12-07 19:02:05,Google DNS,8.8.8.8,ICMP,ONLINE,109.0,ICMP Echo Reply received
+2026-12-07 19:02:05,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,112.0,ICMP Echo Reply received
+2026-12-07 19:02:05,Google Web,https://www.google.com,HTTPS,ONLINE,587.0,HTTP 200 OK
+2026-12-07 19:02:05,GitHub API,https://api.github.com,HTTPS,ONLINE,458.3,HTTP 200 OK
+2026-12-07 19:02:05,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,687.3,HTTP 200 OK
+2026-12-07 19:02:15,Google DNS,8.8.8.8,ICMP,ONLINE,110.0,ICMP Echo Reply received
+2026-12-07 19:02:15,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,109.0,ICMP Echo Reply received
+2026-12-07 19:02:16,Google Web,https://www.google.com,HTTPS,ONLINE,1656.5,HTTP 200 OK
+2026-12-07 19:02:16,GitHub API,https://api.github.com,HTTPS,ONLINE,1437.7,HTTP 200 OK
+2026-12-07 19:02:16,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,1788.0,HTTP 200 OK
+2026-12-07 19:02:16,om,https://www.om.com,HTTPS,OFFLINE,,Connection failed: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-12-07 19:02:16,Google DNS,8.8.8.8,ICMP,ONLINE,105.0,ICMP Echo Reply received
+2026-12-07 19:02:16,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,75.0,ICMP Echo Reply received
+2026-12-07 19:02:17,Google Web,https://www.google.com,HTTPS,ONLINE,509.4,HTTP 200 OK
+2026-12-07 19:02:17,GitHub API,https://api.github.com,HTTPS,ONLINE,402.5,HTTP 200 OK
+2026-12-07 19:02:17,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,564.3,HTTP 200 OK
+2026-12-07 19:02:16,om,https://www.om.com,HTTPS,OFFLINE,,Connection failed: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-12-07 19:02:17,Google DNS,8.8.8.8,ICMP,ONLINE,124.0,ICMP Echo Reply received
+2026-12-07 19:02:17,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,126.0,ICMP Echo Reply received
+2026-12-07 19:02:18,Google Web,https://www.google.com,HTTPS,ONLINE,739.5,HTTP 200 OK
+2026-12-07 19:02:18,GitHub API,https://api.github.com,HTTPS,ONLINE,659.9,HTTP 200 OK
+2026-12-07 19:02:18,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,905.9,HTTP 200 OK
+2026-12-07 19:02:18,om,https://www.om.com,HTTPS,OFFLINE,,Connection failed: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-12-07 19:02:25,Google DNS,8.8.8.8,ICMP,ONLINE,121.0,ICMP Echo Reply received
+2026-12-07 19:02:25,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,93.0,ICMP Echo Reply received
+2026-12-07 19:02:25,Google Web,https://www.google.com,HTTPS,ONLINE,528.6,HTTP 200 OK
+2026-12-07 19:02:25,GitHub API,https://api.github.com,HTTPS,ONLINE,419.0,HTTP 200 OK
+2026-12-07 19:02:25,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,544.6,HTTP 200 OK
+2026-12-07 19:02:25,om,https://www.om.com,HTTPS,OFFLINE,,Connection failed: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-12-07 19:02:35,Google DNS,8.8.8.8,ICMP,ONLINE,103.0,ICMP Echo Reply received
+2026-12-07 19:02:35,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,103.0,ICMP Echo Reply received
+2026-12-07 19:02:35,Google Web,https://www.google.com,HTTPS,ONLINE,531.9,HTTP 200 OK
+2026-12-07 19:02:35,GitHub API,https://api.github.com,HTTPS,ONLINE,403.1,HTTP 200 OK
+2026-12-07 19:02:35,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,671.5,HTTP 200 OK
+2026-12-07 19:02:35,om,https://www.om.com,HTTPS,OFFLINE,,Connection failed: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-12-07 19:02:45,Google DNS,8.8.8.8,ICMP,ONLINE,87.0,ICMP Echo Reply received
+2026-12-07 19:02:45,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,81.0,ICMP Echo Reply received
+2026-12-07 19:02:45,Google Web,https://www.google.com,HTTPS,ONLINE,587.7,HTTP 200 OK
+2026-12-07 19:02:45,GitHub API,https://api.github.com,HTTPS,ONLINE,526.9,HTTP 200 OK
+2026-12-07 19:02:45,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,813.1,HTTP 200 OK
+2026-12-07 19:02:45,om,https://www.om.com,HTTPS,OFFLINE,,Connection failed: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-12-07 19:02:55,Google DNS,8.8.8.8,ICMP,ONLINE,178.0,ICMP Echo Reply received
+2026-12-07 19:02:55,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,177.0,ICMP Echo Reply received
+2026-12-07 19:02:58,Google Web,https://www.google.com,HTTPS,ONLINE,3562.1,HTTP 200 OK
+2026-12-07 19:02:58,GitHub API,https://api.github.com,HTTPS,ONLINE,3483.0,HTTP 200 OK
+2026-12-07 19:02:58,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,3376.0,HTTP 200 OK
+2026-12-07 19:02:55,om,https://www.om.com,HTTPS,OFFLINE,,Connection failed: [WinError 10054] An existing connection was forcibly closed by the remote host
+2026-12-07 19:03:05,Google DNS,8.8.8.8,ICMP,ONLINE,108.0,ICMP Echo Reply received
+2026-12-07 19:03:05,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,128.0,ICMP Echo Reply received
+2026-12-07 19:03:06,Google Web,https://www.google.com,HTTPS,ONLINE,1489.5,HTTP 200 OK
+2026-12-07 19:03:05,GitHub API,https://api.github.com,HTTPS,ONLINE,313.7,HTTP 200 OK
+2026-12-07 19:03:05,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,514.9,HTTP 200 OK
+2026-12-07 19:03:15,Google DNS,8.8.8.8,ICMP,ONLINE,113.0,ICMP Echo Reply received
+2026-12-07 19:03:15,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,112.0,ICMP Echo Reply received
+2026-12-07 19:03:15,Google Web,https://www.google.com,HTTPS,ONLINE,542.8,HTTP 200 OK
+2026-12-07 19:03:15,GitHub API,https://api.github.com,HTTPS,ONLINE,436.5,HTTP 200 OK
+2026-12-07 19:03:15,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,660.1,HTTP 200 OK
+2026-12-07 19:03:25,Google DNS,8.8.8.8,ICMP,ONLINE,40.0,ICMP Echo Reply received
+2026-12-07 19:03:25,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,46.0,ICMP Echo Reply received
+2026-12-07 19:03:25,Google Web,https://www.google.com,HTTPS,ONLINE,729.8,HTTP 200 OK
+2026-12-07 19:03:25,GitHub API,https://api.github.com,HTTPS,ONLINE,634.1,HTTP 200 OK
+2026-12-07 19:03:26,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,801.3,HTTP 200 OK
+2026-12-07 19:03:35,Google DNS,8.8.8.8,ICMP,ONLINE,63.0,ICMP Echo Reply received
+2026-12-07 19:03:35,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,63.0,ICMP Echo Reply received
+2026-12-07 19:03:35,Google Web,https://www.google.com,HTTPS,ONLINE,705.0,HTTP 200 OK
+2026-12-07 19:03:35,GitHub API,https://api.github.com,HTTPS,ONLINE,369.7,HTTP 200 OK
+2026-12-07 19:03:35,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,657.6,HTTP 200 OK
+2026-12-07 19:03:45,Google DNS,8.8.8.8,ICMP,ONLINE,71.0,ICMP Echo Reply received
+2026-12-07 19:03:45,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,69.0,ICMP Echo Reply received
+2026-12-07 19:03:47,Google Web,https://www.google.com,HTTPS,ONLINE,2092.3,HTTP 200 OK
+2026-12-07 19:03:47,GitHub API,https://api.github.com,HTTPS,ONLINE,1806.6,HTTP 200 OK
+2026-12-07 19:03:47,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,2152.3,HTTP 200 OK
+2026-12-07 19:03:55,Google DNS,8.8.8.8,ICMP,ONLINE,181.0,ICMP Echo Reply received
+2026-12-07 19:03:55,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,185.0,ICMP Echo Reply received
+2026-12-07 19:03:59,Google Web,https://www.google.com,HTTPS,ONLINE,4598.9,HTTP 200 OK
+2026-12-07 19:03:59,GitHub API,https://api.github.com,HTTPS,ONLINE,4337.2,HTTP 200 OK
+2026-12-07 19:03:58,Cloudflare Edge,https://www.cloudflare.com,HTTPS,OFFLINE,,Connection failed: _ssl.c:1015: The handshake operation timed out
+2026-12-07 19:04:05,Google DNS,8.8.8.8,ICMP,ONLINE,191.0,ICMP Echo Reply received
+2026-12-07 19:04:05,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,170.0,ICMP Echo Reply received
+2026-12-07 19:04:12,Google Web,https://www.google.com,HTTPS,ONLINE,7139.6,HTTP 200 OK
+2026-12-07 19:04:11,GitHub API,https://api.github.com,HTTPS,ONLINE,5775.3,HTTP 200 OK
+2026-12-07 19:04:10,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,4901.0,HTTP 200 OK
+2026-12-07 19:04:15,Google DNS,8.8.8.8,ICMP,ONLINE,119.0,ICMP Echo Reply received
+2026-12-07 19:04:15,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,112.0,ICMP Echo Reply received
+2026-12-07 19:04:16,Google Web,https://www.google.com,HTTPS,ONLINE,1171.3,HTTP 200 OK
+2026-12-07 19:04:16,GitHub API,https://api.github.com,HTTPS,ONLINE,1449.4,HTTP 200 OK
+2026-12-07 19:04:16,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,1310.1,HTTP 200 OK
+2026-12-07 19:04:25,Google DNS,8.8.8.8,ICMP,ONLINE,81.0,ICMP Echo Reply received
+2026-12-07 19:04:25,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,80.0,ICMP Echo Reply received
+2026-12-07 19:04:25,Google Web,https://www.google.com,HTTPS,ONLINE,626.1,HTTP 200 OK
+2026-12-07 19:04:25,GitHub API,https://api.github.com,HTTPS,ONLINE,324.0,HTTP 200 OK
+2026-12-07 19:04:25,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,625.2,HTTP 200 OK
+2026-12-07 19:04:35,Google DNS,8.8.8.8,ICMP,ONLINE,260.0,ICMP Echo Reply received
+2026-12-07 19:04:35,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,260.0,ICMP Echo Reply received
+2026-12-07 19:04:35,Google Web,https://www.google.com,HTTPS,ONLINE,671.8,HTTP 200 OK
+2026-12-07 19:04:35,GitHub API,https://api.github.com,HTTPS,ONLINE,580.0,HTTP 200 OK
+2026-12-07 19:04:35,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,735.2,HTTP 200 OK
+2026-12-07 19:04:45,Google DNS,8.8.8.8,ICMP,ONLINE,115.0,ICMP Echo Reply received
+2026-12-07 19:04:45,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,114.0,ICMP Echo Reply received
+2026-12-07 19:04:45,Google Web,https://www.google.com,HTTPS,ONLINE,478.1,HTTP 200 OK
+2026-12-07 19:04:45,GitHub API,https://api.github.com,HTTPS,ONLINE,286.0,HTTP 200 OK
+2026-12-07 19:04:45,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,617.4,HTTP 200 OK
+2026-12-07 19:04:55,Google DNS,8.8.8.8,ICMP,ONLINE,83.0,ICMP Echo Reply received
+2026-12-07 19:04:55,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,70.0,ICMP Echo Reply received
+2026-12-07 19:04:59,Google Web,https://www.google.com,HTTPS,ONLINE,3676.0,HTTP 200 OK
+2026-12-07 19:05:01,GitHub API,https://api.github.com,HTTPS,ONLINE,6044.0,HTTP 200 OK
+2026-12-07 19:04:59,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,4626.0,HTTP 200 OK
+2026-12-07 19:05:05,Google DNS,8.8.8.8,ICMP,ONLINE,84.0,ICMP Echo Reply received
+2026-12-07 19:05:05,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,76.0,ICMP Echo Reply received
+2026-12-07 19:05:05,Google Web,https://www.google.com,HTTPS,ONLINE,623.2,HTTP 200 OK
+2026-12-07 19:05:05,GitHub API,https://api.github.com,HTTPS,ONLINE,432.1,HTTP 200 OK
+2026-12-07 19:05:05,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,603.1,HTTP 200 OK
+2026-12-07 19:05:15,Google DNS,8.8.8.8,ICMP,ONLINE,87.0,ICMP Echo Reply received
+2026-12-07 19:05:15,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,95.0,ICMP Echo Reply received
+2026-12-07 19:05:16,Google Web,https://www.google.com,HTTPS,ONLINE,646.9,HTTP 200 OK
+2026-12-07 19:05:15,GitHub API,https://api.github.com,HTTPS,ONLINE,262.1,HTTP 200 OK
+2026-12-07 19:05:16,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,648.0,HTTP 200 OK
+2026-12-07 19:05:25,Google DNS,8.8.8.8,ICMP,ONLINE,90.0,ICMP Echo Reply received
+2026-12-07 19:05:25,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,91.0,ICMP Echo Reply received
+2026-12-07 19:05:25,Google Web,https://www.google.com,HTTPS,ONLINE,422.9,HTTP 200 OK
+2026-12-07 19:05:25,GitHub API,https://api.github.com,HTTPS,ONLINE,291.6,HTTP 403 (Server Reachable)
+2026-12-07 19:05:25,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,533.3,HTTP 200 OK
+2026-12-07 19:05:35,Google DNS,8.8.8.8,ICMP,ONLINE,68.0,ICMP Echo Reply received
+2026-12-07 19:05:35,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,63.0,ICMP Echo Reply received
+2026-12-07 19:05:36,Google Web,https://www.google.com,HTTPS,ONLINE,441.9,HTTP 200 OK
+2026-12-07 19:05:36,GitHub API,https://api.github.com,HTTPS,ONLINE,342.2,HTTP 403 (Server Reachable)
+2026-12-07 19:05:36,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,523.7,HTTP 200 OK
+2026-12-07 19:05:45,Google DNS,8.8.8.8,ICMP,ONLINE,85.0,ICMP Echo Reply received
+2026-12-07 19:05:45,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,117.0,ICMP Echo Reply received
+2026-12-07 19:05:46,Google Web,https://www.google.com,HTTPS,ONLINE,503.0,HTTP 200 OK
+2026-12-07 19:05:46,GitHub API,https://api.github.com,HTTPS,ONLINE,467.0,HTTP 403 (Server Reachable)
+2026-12-07 19:05:46,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,625.7,HTTP 200 OK
+2026-12-07 19:05:55,Google DNS,8.8.8.8,ICMP,ONLINE,142.0,ICMP Echo Reply received
+2026-12-07 19:05:55,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,146.0,ICMP Echo Reply received
+2026-12-07 19:05:56,Google Web,https://www.google.com,HTTPS,ONLINE,569.8,HTTP 200 OK
+2026-12-07 19:05:55,GitHub API,https://api.github.com,HTTPS,ONLINE,368.1,HTTP 403 (Server Reachable)
+2026-12-07 19:05:57,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,1873.8,HTTP 200 OK
+2026-12-07 19:06:05,Google DNS,8.8.8.8,ICMP,ONLINE,114.0,ICMP Echo Reply received
+2026-12-07 19:06:05,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,105.0,ICMP Echo Reply received
+2026-12-07 19:06:06,Google Web,https://www.google.com,HTTPS,ONLINE,499.7,HTTP 200 OK
+2026-12-07 19:06:05,GitHub API,https://api.github.com,HTTPS,ONLINE,244.8,HTTP 403 (Server Reachable)
+2026-12-07 19:06:06,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,490.4,HTTP 200 OK
+2026-12-07 19:06:15,Google DNS,8.8.8.8,ICMP,ONLINE,160.0,ICMP Echo Reply received
+2026-12-07 19:06:15,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,152.0,ICMP Echo Reply received
+2026-12-07 19:06:19,Google Web,https://www.google.com,HTTPS,ONLINE,3524.8,HTTP 200 OK
+2026-12-07 19:06:19,GitHub API,https://api.github.com,HTTPS,ONLINE,3482.8,HTTP 200 OK
+2026-12-07 19:06:19,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,3730.3,HTTP 200 OK
+2026-12-07 19:06:25,Google DNS,8.8.8.8,ICMP,ONLINE,69.0,ICMP Echo Reply received
+2026-12-07 19:06:25,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,110.0,ICMP Echo Reply received
+2026-12-07 19:06:26,Google Web,https://www.google.com,HTTPS,ONLINE,403.3,HTTP 200 OK
+2026-12-07 19:06:25,GitHub API,https://api.github.com,HTTPS,ONLINE,299.7,HTTP 403 (Server Reachable)
+2026-12-07 19:06:26,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,535.5,HTTP 200 OK
+2026-12-07 19:06:35,Google DNS,8.8.8.8,ICMP,ONLINE,53.0,ICMP Echo Reply received
+2026-12-07 19:06:35,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,44.0,ICMP Echo Reply received
+2026-12-07 19:06:39,Google Web,https://www.google.com,HTTPS,ONLINE,3753.7,HTTP 200 OK
+2026-12-07 19:06:38,GitHub API,https://api.github.com,HTTPS,ONLINE,3227.4,HTTP 403 (Server Reachable)
+2026-12-07 19:06:39,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,3894.0,HTTP 200 OK
+2026-12-07 19:06:45,Google DNS,8.8.8.8,ICMP,ONLINE,229.0,ICMP Echo Reply received
+2026-12-07 19:06:45,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,227.0,ICMP Echo Reply received
+2026-12-07 19:06:48,Google Web,https://www.google.com,HTTPS,OFFLINE,,Connection failed: _ssl.c:1015: The handshake operation timed out
+2026-12-07 19:06:55,GitHub API,https://api.github.com,HTTPS,ONLINE,9679.4,HTTP 200 OK
+2026-12-07 19:06:49,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,3987.4,HTTP 200 OK
+2026-12-07 19:06:55,Google DNS,8.8.8.8,ICMP,ONLINE,60.0,ICMP Echo Reply received
+2026-12-07 19:06:55,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,62.0,ICMP Echo Reply received
+2026-12-07 19:06:59,Google Web,https://www.google.com,HTTPS,ONLINE,3492.8,HTTP 200 OK
+2026-12-07 19:07:00,GitHub API,https://api.github.com,HTTPS,ONLINE,5228.1,HTTP 200 OK
+2026-12-07 19:07:00,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,5345.0,HTTP 200 OK
+2026-12-07 19:07:05,Google DNS,8.8.8.8,ICMP,ONLINE,54.0,ICMP Echo Reply received
+2026-12-07 19:07:05,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,43.0,ICMP Echo Reply received
+2026-12-07 19:07:08,Google Web,https://www.google.com,HTTPS,ONLINE,3134.1,HTTP 200 OK
+2026-12-07 19:07:08,GitHub API,https://api.github.com,HTTPS,ONLINE,3134.2,HTTP 403 (Server Reachable)
+2026-12-07 19:07:09,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,3636.7,HTTP 200 OK
+2026-12-07 19:07:16,Google DNS,8.8.8.8,ICMP,ONLINE,372.0,ICMP Echo Reply received
+2026-12-07 19:07:16,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,373.0,ICMP Echo Reply received
+2026-12-07 19:07:17,Google Web,https://www.google.com,HTTPS,ONLINE,1829.5,HTTP 200 OK
+2026-12-07 19:07:17,GitHub API,https://api.github.com,HTTPS,ONLINE,1714.9,HTTP 403 (Server Reachable)
+2026-12-07 19:07:18,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,2376.4,HTTP 200 OK
+2026-12-07 19:07:25,Google DNS,8.8.8.8,ICMP,ONLINE,364.0,ICMP Echo Reply received
+2026-12-07 19:07:25,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,364.0,ICMP Echo Reply received
+2026-12-07 19:07:28,Google Web,https://www.google.com,HTTPS,ONLINE,3190.9,HTTP 200 OK
+2026-12-07 19:07:30,GitHub API,https://api.github.com,HTTPS,ONLINE,4382.9,HTTP 403 (Server Reachable)
+2026-12-07 19:07:29,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,3515.0,HTTP 200 OK
+2026-12-07 19:07:35,Google DNS,8.8.8.8,ICMP,ONLINE,136.0,ICMP Echo Reply received
+2026-12-07 19:07:35,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,149.0,ICMP Echo Reply received
+2026-12-07 19:07:37,Google Web,https://www.google.com,HTTPS,ONLINE,2074.5,HTTP 200 OK
+2026-12-07 19:07:39,GitHub API,https://api.github.com,HTTPS,ONLINE,3602.8,HTTP 403 (Server Reachable)
+2026-12-07 19:07:37,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,2176.7,HTTP 200 OK
+2026-12-07 19:07:45,Google DNS,8.8.8.8,ICMP,ONLINE,93.0,ICMP Echo Reply received
+2026-12-07 19:07:45,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,78.0,ICMP Echo Reply received
+2026-12-07 19:07:47,Google Web,https://www.google.com,HTTPS,ONLINE,2107.4,HTTP 200 OK
+2026-12-07 19:07:48,GitHub API,https://api.github.com,HTTPS,ONLINE,2712.6,HTTP 403 (Server Reachable)
+2026-12-07 19:07:47,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,2106.9,HTTP 200 OK
+2026-12-07 19:07:55,Google DNS,8.8.8.8,ICMP,ONLINE,102.0,ICMP Echo Reply received
+2026-12-07 19:07:55,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,100.0,ICMP Echo Reply received
+2026-12-07 19:07:56,Google Web,https://www.google.com,HTTPS,ONLINE,328.3,HTTP 200 OK
+2026-12-07 19:07:55,GitHub API,https://api.github.com,HTTPS,ONLINE,234.9,HTTP 403 (Server Reachable)
+2026-12-07 19:07:56,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,482.8,HTTP 200 OK
+2026-12-07 19:08:05,Google DNS,8.8.8.8,ICMP,ONLINE,94.0,ICMP Echo Reply received
+2026-12-07 19:08:05,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,92.0,ICMP Echo Reply received
+2026-12-07 19:08:06,Google Web,https://www.google.com,HTTPS,ONLINE,955.3,HTTP 200 OK
+2026-12-07 19:08:06,GitHub API,https://api.github.com,HTTPS,ONLINE,254.9,HTTP 403 (Server Reachable)
+2026-12-07 19:08:06,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,598.5,HTTP 200 OK
+2026-12-07 19:08:15,Google DNS,8.8.8.8,ICMP,ONLINE,55.0,ICMP Echo Reply received
+2026-12-07 19:08:15,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,52.0,ICMP Echo Reply received
+2026-12-07 19:08:16,Google Web,https://www.google.com,HTTPS,ONLINE,537.9,HTTP 200 OK
+2026-12-07 19:08:16,GitHub API,https://api.github.com,HTTPS,ONLINE,445.0,HTTP 200 OK
+2026-12-07 19:08:16,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,607.1,HTTP 200 OK
+2026-12-07 19:08:25,Google DNS,8.8.8.8,ICMP,ONLINE,83.0,ICMP Echo Reply received
+2026-12-07 19:08:25,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,92.0,ICMP Echo Reply received
+2026-12-07 19:08:26,Google Web,https://www.google.com,HTTPS,ONLINE,413.3,HTTP 200 OK
+2026-12-07 19:08:26,GitHub API,https://api.github.com,HTTPS,ONLINE,232.9,HTTP 403 (Server Reachable)
+2026-12-07 19:08:26,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,485.9,HTTP 200 OK
+2026-12-07 19:08:35,Google DNS,8.8.8.8,ICMP,ONLINE,70.0,ICMP Echo Reply received
+2026-12-07 19:08:35,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,65.0,ICMP Echo Reply received
+2026-12-07 19:08:39,Google Web,https://www.google.com,HTTPS,ONLINE,3579.6,HTTP 200 OK
+2026-12-07 19:08:39,GitHub API,https://api.github.com,HTTPS,ONLINE,3463.3,HTTP 403 (Server Reachable)
+2026-12-07 19:08:39,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,3680.8,HTTP 200 OK
+2026-12-07 19:08:45,Google DNS,8.8.8.8,ICMP,ONLINE,37.0,ICMP Echo Reply received
+2026-12-07 19:08:45,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,37.0,ICMP Echo Reply received
+2026-12-07 19:08:46,Google Web,https://www.google.com,HTTPS,ONLINE,536.7,HTTP 200 OK
+2026-12-07 19:08:46,GitHub API,https://api.github.com,HTTPS,ONLINE,446.5,HTTP 403 (Server Reachable)
+2026-12-07 19:08:46,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,601.8,HTTP 200 OK
+2026-12-07 19:08:55,Google DNS,8.8.8.8,ICMP,ONLINE,52.0,ICMP Echo Reply received
+2026-12-07 19:08:55,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,72.0,ICMP Echo Reply received
+2026-12-07 19:08:56,Google Web,https://www.google.com,HTTPS,ONLINE,801.4,HTTP 200 OK
+2026-12-07 19:08:56,GitHub API,https://api.github.com,HTTPS,ONLINE,478.5,HTTP 403 (Server Reachable)
+2026-12-07 19:08:56,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,740.1,HTTP 200 OK
+2026-12-07 19:09:05,Google DNS,8.8.8.8,ICMP,ONLINE,106.0,ICMP Echo Reply received
+2026-12-07 19:09:05,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,94.0,ICMP Echo Reply received
+2026-12-07 19:09:06,Google Web,https://www.google.com,HTTPS,ONLINE,446.7,HTTP 200 OK
+2026-12-07 19:09:06,GitHub API,https://api.github.com,HTTPS,ONLINE,445.4,HTTP 403 (Server Reachable)
+2026-12-07 19:09:06,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,522.5,HTTP 200 OK
+2026-12-07 19:09:15,Google DNS,8.8.8.8,ICMP,ONLINE,71.0,ICMP Echo Reply received
+2026-12-07 19:09:15,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,76.0,ICMP Echo Reply received
+2026-12-07 19:09:16,Google Web,https://www.google.com,HTTPS,ONLINE,389.2,HTTP 200 OK
+2026-12-07 19:09:16,GitHub API,https://api.github.com,HTTPS,ONLINE,278.5,HTTP 403 (Server Reachable)
+2026-12-07 19:09:16,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,444.0,HTTP 200 OK
+2026-12-07 19:09:25,Google DNS,8.8.8.8,ICMP,ONLINE,67.0,ICMP Echo Reply received
+2026-12-07 19:09:25,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,56.0,ICMP Echo Reply received
+2026-12-07 19:09:26,Google Web,https://www.google.com,HTTPS,ONLINE,904.9,HTTP 200 OK
+2026-12-07 19:09:26,GitHub API,https://api.github.com,HTTPS,ONLINE,795.6,HTTP 403 (Server Reachable)
+2026-12-07 19:09:26,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,848.1,HTTP 200 OK
+2026-12-07 19:09:35,Google DNS,8.8.8.8,ICMP,ONLINE,79.0,ICMP Echo Reply received
+2026-12-07 19:09:35,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,60.0,ICMP Echo Reply received
+2026-12-07 19:09:36,Google Web,https://www.google.com,HTTPS,ONLINE,652.3,HTTP 200 OK
+2026-12-07 19:09:36,GitHub API,https://api.github.com,HTTPS,ONLINE,446.3,HTTP 403 (Server Reachable)
+2026-12-07 19:09:36,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,601.4,HTTP 200 OK
+2026-12-07 19:09:45,Google DNS,8.8.8.8,ICMP,ONLINE,54.0,ICMP Echo Reply received
+2026-12-07 19:09:45,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,51.0,ICMP Echo Reply received
+2026-12-07 19:09:46,Google Web,https://www.google.com,HTTPS,ONLINE,678.7,HTTP 200 OK
+2026-12-07 19:09:46,GitHub API,https://api.github.com,HTTPS,ONLINE,334.4,HTTP 403 (Server Reachable)
+2026-12-07 19:09:46,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,680.6,HTTP 200 OK
+2026-12-07 19:09:55,Google DNS,8.8.8.8,ICMP,ONLINE,98.0,ICMP Echo Reply received
+2026-12-07 19:09:55,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,98.0,ICMP Echo Reply received
+2026-12-07 19:09:56,Google Web,https://www.google.com,HTTPS,ONLINE,625.1,HTTP 200 OK
+2026-12-07 19:09:56,GitHub API,https://api.github.com,HTTPS,ONLINE,283.0,HTTP 403 (Server Reachable)
+2026-12-07 19:09:56,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,625.2,HTTP 200 OK
+2026-12-07 19:10:05,Google DNS,8.8.8.8,ICMP,ONLINE,58.0,ICMP Echo Reply received
+2026-12-07 19:10:05,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,55.0,ICMP Echo Reply received
+2026-12-07 19:10:06,Google Web,https://www.google.com,HTTPS,ONLINE,336.5,HTTP 200 OK
+2026-12-07 19:10:06,GitHub API,https://api.github.com,HTTPS,ONLINE,197.8,HTTP 403 (Server Reachable)
+2026-12-07 19:10:06,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,415.0,HTTP 200 OK
+2026-12-07 19:10:15,Google DNS,8.8.8.8,ICMP,ONLINE,80.0,ICMP Echo Reply received
+2026-12-07 19:10:15,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,84.0,ICMP Echo Reply received
+2026-12-07 19:10:16,Google Web,https://www.google.com,HTTPS,ONLINE,554.0,HTTP 200 OK
+2026-12-07 19:10:16,GitHub API,https://api.github.com,HTTPS,ONLINE,259.5,HTTP 403 (Server Reachable)
+2026-12-07 19:10:16,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,553.6,HTTP 200 OK
+2026-12-07 19:10:25,Google DNS,8.8.8.8,ICMP,ONLINE,67.0,ICMP Echo Reply received
+2026-12-07 19:10:25,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,60.0,ICMP Echo Reply received
+2026-12-07 19:10:28,Google Web,https://www.google.com,HTTPS,ONLINE,2362.9,HTTP 200 OK
+2026-12-07 19:10:28,GitHub API,https://api.github.com,HTTPS,ONLINE,2346.2,HTTP 403 (Server Reachable)
+2026-12-07 19:10:28,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,2402.9,HTTP 200 OK
+2026-12-07 19:10:35,Google DNS,8.8.8.8,ICMP,ONLINE,143.0,ICMP Echo Reply received
+2026-12-07 19:10:35,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,143.0,ICMP Echo Reply received
+2026-12-07 19:10:37,Google Web,https://www.google.com,HTTPS,ONLINE,1273.3,HTTP 200 OK
+2026-12-07 19:10:37,GitHub API,https://api.github.com,HTTPS,ONLINE,1238.3,HTTP 403 (Server Reachable)
+2026-12-07 19:10:37,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,1553.1,HTTP 200 OK
+2026-12-07 19:10:45,Google DNS,8.8.8.8,ICMP,ONLINE,91.0,ICMP Echo Reply received
+2026-12-07 19:10:45,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,111.0,ICMP Echo Reply received
+2026-12-07 19:10:46,Google Web,https://www.google.com,HTTPS,ONLINE,869.1,HTTP 200 OK
+2026-12-07 19:10:46,GitHub API,https://api.github.com,HTTPS,ONLINE,264.5,HTTP 403 (Server Reachable)
+2026-12-07 19:10:46,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,769.0,HTTP 200 OK
+2026-12-07 19:10:55,Google DNS,8.8.8.8,ICMP,ONLINE,78.0,ICMP Echo Reply received
+2026-12-07 19:10:55,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,102.0,ICMP Echo Reply received
+2026-12-07 19:10:56,Google Web,https://www.google.com,HTTPS,ONLINE,345.5,HTTP 200 OK
+2026-12-07 19:10:56,GitHub API,https://api.github.com,HTTPS,ONLINE,229.6,HTTP 403 (Server Reachable)
+2026-12-07 19:10:56,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,486.1,HTTP 200 OK
+2026-12-07 19:11:05,Google DNS,8.8.8.8,ICMP,ONLINE,56.0,ICMP Echo Reply received
+2026-12-07 19:11:05,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,52.0,ICMP Echo Reply received
+2026-12-07 19:11:06,Google Web,https://www.google.com,HTTPS,ONLINE,416.9,HTTP 200 OK
+2026-12-07 19:11:06,GitHub API,https://api.github.com,HTTPS,ONLINE,274.6,HTTP 403 (Server Reachable)
+2026-12-07 19:11:06,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,464.4,HTTP 200 OK
+2026-12-07 19:11:15,Google DNS,8.8.8.8,ICMP,ONLINE,51.0,ICMP Echo Reply received
+2026-12-07 19:11:15,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,49.0,ICMP Echo Reply received
+2026-12-07 19:11:16,Google Web,https://www.google.com,HTTPS,ONLINE,868.0,HTTP 200 OK
+2026-12-07 19:11:16,GitHub API,https://api.github.com,HTTPS,ONLINE,242.9,HTTP 403 (Server Reachable)
+2026-12-07 19:11:16,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,740.0,HTTP 200 OK
+2026-12-07 19:11:25,Google DNS,8.8.8.8,ICMP,ONLINE,73.0,ICMP Echo Reply received
+2026-12-07 19:11:25,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,77.0,ICMP Echo Reply received
+2026-12-07 19:11:26,Google Web,https://www.google.com,HTTPS,ONLINE,371.2,HTTP 200 OK
+2026-12-07 19:11:26,GitHub API,https://api.github.com,HTTPS,ONLINE,277.3,HTTP 403 (Server Reachable)
+2026-12-07 19:11:26,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,483.6,HTTP 200 OK
+2026-12-07 19:11:35,Google DNS,8.8.8.8,ICMP,ONLINE,55.0,ICMP Echo Reply received
+2026-12-07 19:11:35,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,52.0,ICMP Echo Reply received
+2026-12-07 19:11:36,Google Web,https://www.google.com,HTTPS,ONLINE,352.8,HTTP 200 OK
+2026-12-07 19:11:36,GitHub API,https://api.github.com,HTTPS,ONLINE,233.7,HTTP 403 (Server Reachable)
+2026-12-07 19:11:36,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,460.5,HTTP 200 OK
+2026-12-07 19:11:46,Google DNS,8.8.8.8,ICMP,ONLINE,47.0,ICMP Echo Reply received
+2026-12-07 19:11:46,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,48.0,ICMP Echo Reply received
+2026-12-07 19:11:46,Google Web,https://www.google.com,HTTPS,ONLINE,448.3,HTTP 200 OK
+2026-12-07 19:11:46,GitHub API,https://api.github.com,HTTPS,ONLINE,228.8,HTTP 403 (Server Reachable)
+2026-12-07 19:11:46,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,435.2,HTTP 200 OK
+2026-12-07 19:11:55,Google DNS,8.8.8.8,ICMP,ONLINE,109.0,ICMP Echo Reply received
+2026-12-07 19:11:55,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,82.0,ICMP Echo Reply received
+2026-12-07 19:11:56,Google Web,https://www.google.com,HTTPS,ONLINE,387.2,HTTP 200 OK
+2026-12-07 19:11:56,GitHub API,https://api.github.com,HTTPS,ONLINE,236.7,HTTP 403 (Server Reachable)
+2026-12-07 19:11:56,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,467.0,HTTP 200 OK
+2026-12-07 19:12:06,Google DNS,8.8.8.8,ICMP,ONLINE,108.0,ICMP Echo Reply received
+2026-12-07 19:12:06,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,79.0,ICMP Echo Reply received
+2026-12-07 19:12:06,Google Web,https://www.google.com,HTTPS,ONLINE,446.1,HTTP 200 OK
+2026-12-07 19:12:06,GitHub API,https://api.github.com,HTTPS,ONLINE,234.7,HTTP 403 (Server Reachable)
+2026-12-07 19:12:06,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,440.7,HTTP 200 OK
+2026-12-07 19:12:15,Google DNS,8.8.8.8,ICMP,ONLINE,88.0,ICMP Echo Reply received
+2026-12-07 19:12:15,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,94.0,ICMP Echo Reply received
+2026-12-07 19:12:17,Google Web,https://www.google.com,HTTPS,ONLINE,1419.7,HTTP 200 OK
+2026-12-07 19:12:16,GitHub API,https://api.github.com,HTTPS,ONLINE,259.4,HTTP 403 (Server Reachable)
+2026-12-07 19:12:16,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,498.3,HTTP 200 OK
+2026-12-07 19:12:25,Google DNS,8.8.8.8,ICMP,ONLINE,101.0,ICMP Echo Reply received
+2026-12-07 19:12:25,Cloudflare DNS,1.1.1.1,ICMP,ONLINE,100.0,ICMP Echo Reply received
+2026-12-07 19:12:26,Google Web,https://www.google.com,HTTPS,ONLINE,389.7,HTTP 200 OK
+2026-12-07 19:12:26,GitHub API,https://api.github.com,HTTPS,ONLINE,249.5,HTTP 403 (Server Reachable)
+2026-12-07 19:12:26,Cloudflare Edge,https://www.cloudflare.com,HTTPS,ONLINE,474.2,HTTP 200 OK

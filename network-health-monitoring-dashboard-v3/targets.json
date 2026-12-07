@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Google DNS",
+    "host": "8.8.8.8",
+    "protocol": "AUTO",
+    "port": 53
+  },
+  {
+    "name": "Cloudflare DNS",
+    "host": "1.1.1.1",
+    "protocol": "AUTO",
+    "port": 443
+  },
+  {
+    "name": "Google Web",
+    "host": "https://www.google.com",
+    "protocol": "HTTPS",
+    "port": 443
+  },
+  {
+    "name": "GitHub API",
+    "host": "https://api.github.com",
+    "protocol": "HTTPS",
+    "port": 443
+  },
+  {
+    "name": "Cloudflare Edge",
+    "host": "https://www.cloudflare.com",
+    "protocol": "HTTPS",
+    "port": 443
+  }
+]
